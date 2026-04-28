@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conditional Statements</title>
+</head>
+<body>
+    <p>Click the button for Playing Outside</p>
+    <p id="Hook"></p>
+    <p id="Rivals"></p>
+    <button onclick="myFunction()">Try it</button>
+    <script>
+        function myFunction() {
+            var time = new Date().getHours();
+            var greeting;
+            if (time < 21) {
+                greeting = "Play Outside!";
+            } else if (time < 13) {
+                greeting = "Study and do your homework!";
+            
+            }
+            else {
+                greeting = "Go to sleep!";
+            }
+            document.getElementById("Hook").innerHTML = "The current hour is " + time;
+            document.getElementById("Rivals").innerHTML = greeting;
+        }
+    </script>
+</body>
+</html>
